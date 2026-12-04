@@ -1,1 +1,20 @@
-{"status":"not_checked","note":"Run the GitHub Actions workflow to check which extensions exist upstream."}
+{
+  "upstream": "https://raw.githubusercontent.com/yuzono/anime-repo/repo/index.min.json",
+  "matches": {
+    "reanime": [
+      "Aniyomi: Re:ANIME"
+    ],
+    "kotoplay": [],
+    "miruro": [],
+    "gotaku": [
+      "Aniyomi: Gotaku"
+    ],
+    "anipm": [
+      "Aniyomi: AniPM"
+    ]
+  },
+  "missing": [
+    "kotoplay",
+    "miruro"
+  ]
+}
